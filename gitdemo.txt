@@ -1,0 +1,90 @@
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~
+$ mkdir project
+mkdir: cannot create directory ‘project’: File exists
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~
+$ mkdir projectdemo
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~
+$ cd projectdemo
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo
+$ git init
+Initialized empty Git repository in C:/Users/Payal/projectdemo/.git/
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ vim demo.txt
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git add demo.txt
+warning: LF will be replaced by CRLF in demo.txt.
+The file will have its original line endings in your working directory
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git config --global user.email "mahajan.1593@gmail.com"
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git config --global user.name "mahajan"
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git  commit -m "done"
+[master (root-commit) 822f56b] done
+ 1 file changed, 1 insertion(+)
+ create mode 100644 demo.txt
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git remote add  mahi https://github.com/Mahimungal/impactdemo.git
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git push --all mahi
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 222 bytes | 222.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0)
+remote:
+remote: Create a pull request for 'master' on GitHub by visiting:
+remote:      https://github.com/Mahimungal/impactdemo/pull/new/master
+remote:
+To https://github.com/Mahimungal/impactdemo.git
+ * [new branch]      master -> master
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git remote add  origin https://github.com/Mahimungal/impactdemo.git
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git push --all origin
+Everything up-to-date
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status main
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status  mahi
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status  master
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status  master
+On branch master
+nothing to commit, working tree clean
+
+Payal@LAPTOP-EN7955F3 MINGW64 ~/projectdemo (master)
+$ git status  master
